@@ -4,3 +4,5 @@
   - Sheet Fig.9 column CONTROL (not documented as a subject).
   - Sheet Fig7 (finger tapping): its columns repeat Cont/Ipsi labels without saying which task each is.
   - Sheets Fig1-Fig6 (instrument characterisation, not participant recordings).
+1.0.1 2026-11-28
+  - Corrected dataset_description Name/Authors from the source record and article. Authors: the Zenodo record (doi:10.5281/zenodo.14785479) lists a single creator given only as the surname 'Dalla Mora'; the full author list in order is taken from the article whose figure data the record holds (doi:10.1364/boe.403327, Crossref).
