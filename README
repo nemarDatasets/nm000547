@@ -1,6 +1,6 @@
 # Dataset of: "Wearable and wireless time-domain near-infrared spectroscopy system for brain and muscle hemodynamic monitoring"
 
-Source: doi:10.5281/zenodo.14785479 (CC-BY-4.0). Authors as listed by the source: Dalla Mora.
+Source: doi:10.5281/zenodo.14785479 (CC-BY-4.0). Authors: Michele Lacerenza, Mauro Buttafava, Marco Renna, Alberto Dalla Mora, Lorenzo Spinelli, Franco Zappa, Antonio Pifferi, Alessandro Torricelli, Alberto Tosi, Davide Contini. Authors: the Zenodo record (doi:10.5281/zenodo.14785479) lists a single creator given only as the surname 'Dalla Mora'; the full author list in order is taken from the article whose figure data the record holds (doi:10.1364/boe.403327, Crossref).
 References: https://doi.org/10.1364/boe.403327
 
 Per-subject hemodynamic time courses published as the figure data of a wearable time-domain NIRS article: outdoor bike riding (Fig. 9) and regional saturation (Fig. 8), three subjects each.
