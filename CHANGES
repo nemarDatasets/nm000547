@@ -1,0 +1,6 @@
+1.0.0 2026-11-28
+  - Spreadsheet columns converted to SNIRF; values unchanged.
+  - Rows without a time or head value are not copied.
+  - Sheet Fig.9 column CONTROL (not documented as a subject).
+  - Sheet Fig7 (finger tapping): its columns repeat Cont/Ipsi labels without saying which task each is.
+  - Sheets Fig1-Fig6 (instrument characterisation, not participant recordings).

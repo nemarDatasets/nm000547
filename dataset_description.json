@@ -1,0 +1,32 @@
+{
+  "Name": "Dataset of: \"Wearable and wireless time-domain near-infrared spectroscopy system for brain and muscle hemodynamic monitoring\"",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Dalla Mora"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/14785479",
+      "DOI": "doi:10.5281/zenodo.14785479"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1364/boe.403327"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Original authors / acquisition device",
+      "Description": "Time courses computed by the authors from their time-domain NIRS system and published as the data behind the article's figures (ALLDATA.xlsx)."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS intake round 2 (claude-fnirs-intake2)",
+      "Description": "Format conversion of the per-subject figure-data columns (sheets Fig.9 and Fig8) to SNIRF; values unchanged."
+    }
+  ],
+  "EthicsApprovals": [
+    "All subjects included in these measurements cooperated voluntarily and previously provided written informed consent to the procedures of the study, which was approved by the Ethics Committee of Politecnico di Milano."
+  ]
+}

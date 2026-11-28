@@ -1,0 +1,3 @@
+name	type	source	detector	wavelength_nominal	units	status	description
+S1_D1 hbo	NIRSCWHBO	S1	D1	n/a	uM	good	HbO2 change (sheet Fig.9)
+S1_D1 hbr	NIRSCWHBR	S1	D1	n/a	uM	good	HHb change (sheet Fig.9)

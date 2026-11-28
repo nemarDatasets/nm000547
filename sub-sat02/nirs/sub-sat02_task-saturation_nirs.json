@@ -1,0 +1,13 @@
+{
+  "TaskName": "saturation",
+  "SamplingFrequency": 1.0,
+  "NIRSChannelCount": 1,
+  "NIRSSourceOptodeCount": 1,
+  "NIRSDetectorOptodeCount": 1,
+  "PowerLineFrequency": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 359.0,
+  "Manufacturer": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}
