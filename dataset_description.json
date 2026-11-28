@@ -5,7 +5,16 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Dalla Mora"
+    "Michele Lacerenza",
+    "Mauro Buttafava",
+    "Marco Renna",
+    "Alberto Dalla Mora",
+    "Lorenzo Spinelli",
+    "Franco Zappa",
+    "Antonio Pifferi",
+    "Alessandro Torricelli",
+    "Alberto Tosi",
+    "Davide Contini"
   ],
   "SourceDatasets": [
     {
