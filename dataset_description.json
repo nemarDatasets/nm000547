@@ -1,7 +1,7 @@
 {
   "Name": "Dataset of: \"Wearable and wireless time-domain near-infrared spectroscopy system for brain and muscle hemodynamic monitoring\"",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
+  "Version": "1.0.2",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
