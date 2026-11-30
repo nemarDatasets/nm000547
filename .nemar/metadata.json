@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Dataset of: \"Wearable and wireless time-domain near-infrared spectroscopy system for brain and muscle hemodynamic monitoring\"",
-  "description": "Per-subject hemodynamic time courses from a wearable, wireless time-domain near-infrared spectroscopy (TD-NIRS) system for brain and muscle monitoring. The data are the figure data from the associated article: HbO2 and HHb changes during an outdoor bike riding protocol, and head StO2 with arm StO2 and SpO2 regional saturation, each for three subjects. Time courses are converted to SNIRF in a BIDS-NIRS derivative dataset.",
-  "methods_description": "Time-domain NIRS recordings were acquired with a wearable wireless device during an outdoor bike riding protocol and regional saturation measurements on the head and arm. Hemodynamic time courses (HbO2 and HHb in uM at 1 s steps; StO2 and SpO2 in %) were computed by the original authors and converted from spreadsheet columns to SNIRF with values unchanged.",
+  "description": "Per-subject hemodynamic time courses published as the figure data of an article on a wearable, wireless time-domain near-infrared spectroscopy (TD-NIRS) system. They cover oxy- and deoxyhemoglobin changes during an outdoor bike-riding protocol and regional tissue oxygen saturation (StO2) in head and arm, with three subjects per experiment. The data were converted from spreadsheet columns to SNIRF in a BIDS-NIRS derivative dataset.",
+  "methods_description": "Time courses were computed by the original authors from a wearable time-domain NIRS system. HbO2 and HHb changes (uM) were sampled in 1 s steps during outdoor bike riding. Head StO2 (%) was recorded as the data channel, with arm StO2 and SpO2 as auxiliary channels. Spreadsheet columns were converted to SNIRF with values unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,27 +29,27 @@
   },
   "keywords": [
     {
-      "term": "near-infrared spectroscopy"
+      "term": "fNIRS"
     },
     {
       "term": "time-domain NIRS"
     },
     {
-      "term": "fNIRS"
-    },
-    {
       "term": "wearable device"
     },
     {
-      "term": "muscle hemodynamics"
+      "term": "hemodynamic monitoring"
+    },
+    {
+      "term": "muscle oxygenation"
     },
     {
       "term": "tissue oxygen saturation"
     },
     {
-      "term": "Hemodynamics",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006439"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -81,9 +81,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5cca73ce4f281c0881fd00c862cea6371c2eb393caa991313962bd591a8da9ae"
+  "source_hash": "a91c87871b3af2bedf2ec2fa33b189d7f0b36d765ca000f74c3b3745fd894c02"
 }
