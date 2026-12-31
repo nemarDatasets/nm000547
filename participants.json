@@ -1,5 +1,8 @@
 {
   "experiment": {
     "Description": "Which figure/protocol of the source the recordings come from"
+  },
+  "measurement_site": {
+    "Description": "Body site of the NIRS data channels (sub-bike: article abstract; sub-sat: head StO2, sheet Fig8)"
   }
 }
